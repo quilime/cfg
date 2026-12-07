@@ -18,7 +18,7 @@
 [[ -o interactive ]] || return 0
 
 zmodload zsh/datetime
-zmodload zsh/files
+zmodload -m -F zsh/files b:zf_\*
 
 : ${CDS_DB:="${${(%):-%x}:A:h}/cd-smart.tsv"}
 : ${CDS_MAXAGE:=1000}
